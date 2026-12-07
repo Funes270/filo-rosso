@@ -1,0 +1,22 @@
+const fs=require('fs');
+const L=(fs.readFileSync(__dirname+'/domande.txt','utf8')+'\n'+fs.readFileSync(__dirname+'/domande2.txt','utf8')).split('\n').filter(l=>l.trim()&&l[0]!='#');
+const Q=L.map((l,i)=>{const p=l.split('|');if(p.length!=9)console.log('CAMPI',p.length,l.slice(0,80));
+ const t=p[8].split(',').map(s=>s.trim());
+ return{a:'TENIAV'.indexOf(p[0]),d:+p[1],q:p[2],o:p.slice(3,7),c:p[7],t}});
+console.log('domande',Q.length,[...'TENIAV'].map((c,i)=>c+Q.filter(q=>q.a==i).length).join(' '));
+const ent={};Q.forEach((q,i)=>q.t.forEach(t=>{if(t[0]!='>')(ent[t]??=[]).push(i)}));
+const low=Object.entries(ent).map(([t,v])=>[t,v.length,new Set(v.map(i=>Q[i].a)).size]).sort((a,b)=>a[1]-b[1]);
+console.log('temi',low.length);console.log('scarsi',low.filter(x=>x[1]<4||x[2]<3).map(x=>x.join(':')).join('  '));
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+Q.forEach((q,i)=>{const a=norm(q.o[0]);q.t.forEach(t=>{const e=t[0]!='>';const n=norm(t.replace('>',''));
+ if(!ent[t.replace('>','')])console.log('TEMA SENZA INGRESSI',t,q.q);
+ if(e&&(a.includes(n.slice(0,Math.max(4,n.length-1)))||n.split(' ').some(w=>w.length>3&&a.includes(w.slice(0,-1)))))console.log('SVELA?',t,'|',q.q,'|',q.o[0])});
+ if(new Set(q.o.map(norm)).size!=4)console.log('OPZIONI DOPPIE',q.q);
+ // la domanda contiene la risposta?
+ if(norm(q.q).includes(a)&&a.length>2)console.log('RISPOSTA NEL TESTO',q.q,q.o[0]);
+ const nb=new Set;q.t.forEach(t=>(ent[t.replace('>','')]||[]).forEach(j=>j!=i&&nb.add(j)));q.nb=nb;
+ const ar=new Set([...nb].map(j=>Q[j].a));if(ar.size<5)console.log('POCHE AREE',ar.size,q.q)});
+const w=s=>new Set(norm(s).split(/[^a-z0-9]+/).filter(x=>x.length>4));
+Q.forEach((a,i)=>Q.slice(i+1).forEach(b=>{const A=w(a.q),B=w(b.q),c=[...A].filter(x=>B.has(x)).length;if(norm(a.o[0])==norm(b.o[0])&&c>=2||c>=4)console.log('SIMILI',a.q,'('+a.o[0]+') ~',b.q,'('+b.o[0]+')')}));
+const R=Q.map(q=>JSON.stringify([q.a,q.d,q.q,q.o,q.c,q.t]));fs.writeFileSync(__dirname+'/domande.js','window.DOMANDE=[\n'+R.join(',\n')+'\n];\n');fs.writeFileSync(__dirname+'/domande.json','['+R.join(',')+']');
+console.log('max domanda',Math.max(...Q.map(q=>q.q.length)),'max opzione',Math.max(...Q.flatMap(q=>q.o.map(o=>o.length))),'max curiosità',Math.max(...Q.map(q=>q.c.length)),'kb',fs.statSync(__dirname+'/domande.json').size/1024|0);

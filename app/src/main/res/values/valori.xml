@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Filo Rosso</string>
+    <color name="notte">#0D0710</color>
+    <color name="icona">#17100F</color>
+    <style name="Tema" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/notte</item>
+        <item name="android:colorBackground">@color/notte</item>
+        <item name="android:statusBarColor">@color/notte</item>
+        <item name="android:navigationBarColor">@color/notte</item>
+    </style>
+</resources>

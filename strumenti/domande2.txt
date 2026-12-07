@@ -1,0 +1,281 @@
+# secondo blocco
+T|2|In che anno scoppiò la Rivoluzione d'ottobre, in Russia?|1917|1905|1912|1924|Per il nostro calendario era già novembre: in Russia si usava ancora quello giuliano.|rivoluzioni,Russia,misurare il tempo
+T|1|Quale regina di Francia fu ghigliottinata nel 1793?|Maria Antonietta|Caterina de' Medici|Giuseppina|Margot|La frase sulle brioche da dare al popolo, quasi certamente, non l'ha mai detta.|rivoluzioni,Francia,re e regine,donne,>in cucina
+T|1|Chi guidò la marcia del sale in India, nel 1930?|Gandhi|Nehru|Tagore|Ambedkar|Camminò per quasi 400 chilometri fino al mare, contro la tassa inglese sul sale.|sale,India,rivoluzioni,mare,viaggi
+T|2|In quale Stato americano scoppiò la corsa all'oro del 1849?|California|Texas|Florida|Ohio|A fare affari furono spesso i negozianti che vendevano pale e setacci.|oro,Stati Uniti,viaggi,fiumi
+T|2|Quale imperatore concesse ai cristiani la libertà di culto nel 313?|Costantino|Nerone|Diocleziano|Traiano|L'accordo è ricordato come editto di Milano.|Milano,Roma antica,imperi
+T|2|Quale imperatore fece cominciare la costruzione del Colosseo?|Vespasiano|Nerone|Augusto|Adriano|Il figlio Tito lo inaugurò nell'80 d.C. con cento giorni di giochi.|Roma,Roma antica,architettura
+T|1|In quale giorno di marzo fu ucciso Giulio Cesare?|Il 15|Il 1°|Il 21|Il 30|Erano le idi. Cadde ai piedi di una statua di Pompeo, il suo vecchio rivale.|misurare il tempo,Roma antica,numeri
+T|2|A quale popolo appartenevano, secondo la tradizione, gli ultimi re di Roma?|Etruschi|Greci|Galli|Sanniti|La loro lingua si legge, ma in gran parte ancora non si capisce.|re e regine,Roma antica,misteri,>alfabeti
+T|1|Quali animali, secondo la leggenda, salvarono il Campidoglio dai Galli?|Le oche|I cani|I lupi|I cavalli|Erano sacre a Giunone, e con le loro grida svegliarono le guardie.|Roma antica,guerra,Roma,>uccelli
+T|2|Quanti anni durò davvero la guerra dei Cent'anni?|116|100|99|150|Andò dal 1337 al 1453, con lunghe pause.|guerra,Francia,Inghilterra,numeri
+T|1|Quale ragazza guidò i francesi alla liberazione di Orléans?|Giovanna d'Arco|Anna Bolena|Madame Curie|Eleonora d'Aquitania|Fu bruciata sul rogo a circa 19 anni.|donne,Francia,guerra,fuoco
+T|2|Quale impero conquistò Costantinopoli nel 1453?|Ottomano|Mongolo|Russo|Persiano|Ad abbattere le mura contribuì un cannone gigantesco, opera di un fonditore ungherese.|muri,imperi,guerra
+T|3|Quale popolo teneva i conti con cordicelle annodate, i quipu?|Gli Inca|I Vichinghi|I Mongoli|I Fenici|Ogni tipo di nodo e la sua posizione indicavano un numero.|numeri,codici,America Latina,alfabeti
+T|2|Chi arrivò per primo dall'Europa all'India via mare, nel 1498?|Vasco da Gama|Magellano|Cristoforo Colombo|Francis Drake|Tornò con un carico di spezie che valeva molto più del costo del viaggio.|spezie,navi,esplorazioni,prime volte,>India
+T|1|Da quale navigatore prende il nome l'America?|Amerigo Vespucci|Cristoforo Colombo|Giovanni Caboto|Giovanni da Verrazzano|Il nome comparve su una mappa tedesca del 1507.|esplorazioni,parole,navi,>Firenze
+T|2|Su quale nave inglese avvenne nel 1789 un famoso ammutinamento?|Bounty|Victory|Endeavour|Beagle|Trasportava piantine di albero del pane da Tahiti ai Caraibi.|navi,isole,alberi,rivoluzioni
+T|2|Quale imperatrice di Russia era nata principessa tedesca?|Caterina la Grande|Anastasia|Elisabetta|Alessandra|La sua collezione di quadri diede origine al museo dell'Ermitage.|Russia,donne,re e regine,pittura,>Germania
+T|1|Quale Paese regalò agli Stati Uniti la Statua della Libertà?|Francia|Inghilterra|Italia|Spagna|È di rame. La struttura interna è di Gustave Eiffel.|scultura,Stati Uniti,metalli,torri,>Francia
+T|1|Quale re di Francia era detto il Re Sole?|Luigi XIV|Luigi XVI|Enrico IV|Francesco I|Regnò per 72 anni, più di ogni altro sovrano europeo.|Sole,re e regine,Francia,primati
+T|2|In che anno si tennero, secondo la tradizione, le prime Olimpiadi antiche?|776 a.C.|1200 a.C.|490 a.C.|323 a.C.|La prima gara era una corsa di circa 190 metri: uno «stadio».|Olimpiadi,antichi Greci,numeri,corsa
+T|2|Quale filosofo fu maestro di Alessandro Magno?|Aristotele|Socrate|Platone|Epicuro|Studiò di tutto, dalla politica ai pulcini dentro le uova.|antichi Greci,re e regine,libri,>uova
+T|1|Quale filosofo morì bevendo la cicuta?|Socrate|Platone|Seneca|Diogene|Non scrisse nulla: lo conosciamo soprattutto grazie a Platone.|veleni,antichi Greci,libri
+T|2|Quale animale ingoia un uomo nello stemma dei Visconti di Milano?|Un serpente|Un leone|Un orso|Un lupo|È il «biscione», che oggi si trova anche nel marchio dell'Alfa Romeo.|Milano,Medioevo,mostri,>serpenti
+T|3|L'eruzione di quale vulcano provocò nel 1816 «l'anno senza estate»?|Tambora|Krakatoa|Vesuvio|Fuji|Chiusa in casa dal maltempo, Mary Shelley cominciò a scrivere Frankenstein.|vulcani,isole,libri,>mostri
+T|2|Per quale fiore l'Olanda del Seicento perse la testa e molti soldi?|Il tulipano|La rosa|L'orchidea|Il giglio|Un solo bulbo raro poteva costare quanto una casa.|piante,denaro,colori
+T|2|Quale dirigibile tedesco prese fuoco in America nel 1937?|Hindenburg|Norge|Graf Zeppelin|Nautilus|Era lungo 245 metri, quasi come il Titanic.|volo,fuoco,Stati Uniti,Germania
+T|1|In che anno sono arrivate in tasca monete e banconote in euro?|2002|1999|2000|2005|In Italia il cambio era di 1.936,27 lire per un euro.|denaro,numeri,prime volte
+T|1|Chi attraversò per primo l'Atlantico in aereo da solo e senza scalo?|Charles Lindbergh|Amelia Earhart|Italo Balbo|Louis Blériot|Nel 1927 volò da New York a Parigi per 33 ore e mezza, senza dormire.|volo,mare,prime volte,>Parigi
+T|3|Quale sherpa salì sull'Everest con Edmund Hillary nel 1953?|Tenzing Norgay|Ang Rita|Apa Sherpa|Babu Chiri|Non conoscendo il suo giorno di nascita, scelse di festeggiarlo nella data della salita.|montagne,prime volte,esplorazioni
+T|1|Per quale faraone fu costruita la Grande Piramide di Giza?|Cheope|Tutankhamon|Ramses II|Cleopatra|Rimase la costruzione più alta del mondo per quasi quattromila anni.|Egitto,architettura,primati,re e regine
+T|1|Quale imperatore avrebbe suonato mentre Roma bruciava?|Nerone|Caligola|Tiberio|Commodo|Secondo Tacito, quando l'incendio scoppiò si trovava ad Anzio.|fuoco,Roma,strumenti musicali,errori
+T|2|Quale animale Caligola avrebbe voluto nominare console?|Il suo cavallo|Il suo cane|Un leone|Una scimmia|Si chiamava Incitatus e aveva una mangiatoia d'avorio.|Roma antica,misteri,>cavalli
+T|2|Quale popolo creò l'alfabeto da cui deriva quello greco?|I Fenici|Gli Egizi|I Persiani|Gli Ittiti|Aveva solo consonanti: le vocali le aggiunsero i Greci.|alfabeti,navi,mare,antichi Greci
+T|2|Quale popolo della Mesopotamia inventò la scrittura cuneiforme?|I Sumeri|I Fenici|Gli Assiri|I Persiani|Molte delle tavolette più antiche sono semplici conti e ricevute.|alfabeti,invenzioni,fiumi,denaro
+T|2|Che cosa portò in Alaska nel 1925 la staffetta di slitte del cane Balto?|Un siero|Oro|La posta|Armi|Serviva a fermare un'epidemia di difterite nella cittadina di Nome.|cani,ghiaccio,medicina,Stati Uniti
+T|1|Quale malattia dei marinai si curava con limoni e arance?|Lo scorbuto|La malaria|La peste|Il tifo|Dipende dalla mancanza di vitamina C.|navi,medicina,mare,piante
+T|2|Da quale città partiva la prima ferrovia italiana, nel 1839?|Napoli|Torino|Milano|Firenze|Arrivava a Portici, a poco più di 7 chilometri.|treni,prime volte,re e regine,>Napoli
+
+E|1|Qual è la capitale del Canada?|Ottawa|Toronto|Montréal|Vancouver|D'inverno il suo canale gelato diventa una pista di pattinaggio di quasi 8 chilometri.|errori,ghiaccio,acqua
+E|1|Qual è la capitale della Turchia?|Ankara|Istanbul|Smirne|Antalya|Un tempo si chiamava Angora, come i gatti.|errori,parole,felini
+E|2|Qual è la capitale della Nuova Zelanda?|Wellington|Auckland|Christchurch|Sydney|È la capitale più a sud tra quelle degli Stati sovrani.|isole,errori,primati
+E|1|Quale fiume attraversa Londra?|Tamigi|Severn|Mersey|Senna|Nei grandi freddi del passato gelava, e sul ghiaccio si teneva una fiera.|fiumi,Inghilterra,ponti,ghiaccio
+E|1|Quale fiume passa sotto il Ponte Vecchio?|Arno|Tevere|Po|Adige|Le botteghe sul ponte erano dei macellai: poi un Medici le riservò agli orafi.|Firenze,fiumi,ponti,oro
+E|1|Quale fiume ha scavato il Grand Canyon?|Colorado|Mississippi|Rio Grande|Missouri|Il nome è spagnolo e vuol dire «di colore rossastro».|fiumi,Stati Uniti,deserto,>colori
+E|1|Quale fiume trasporta più acqua di tutti?|Rio delle Amazzoni|Nilo|Mississippi|Gange|Il nome richiama le guerriere del mito greco.|fiumi,acqua,primati,America Latina,>miti
+E|2|In quale Paese si trova gran parte del deserto di Atacama?|Cile|Messico|Namibia|Australia|È così asciutto e limpido che vi hanno costruito alcuni dei telescopi più grandi.|deserto,stelle,primati,>America Latina
+E|2|A quale Paese appartiene l'Isola di Pasqua, con le sue statue giganti?|Cile|Perù|Nuova Zelanda|Francia|I moai sono quasi mille, e molti hanno anche il corpo, sepolto nel terreno.|isole,scultura,misteri,>America Latina
+E|3|Qual è il deserto più grande del mondo, contando anche quelli freddi?|L'Antartide|Il Sahara|Il Gobi|Il deserto arabico|Un deserto si definisce dalla poca pioggia, non dal caldo.|deserto,errori,primati,>ghiaccio
+E|1|In quale città si trova il Burj Khalifa, alto 828 metri?|Dubai|Doha|Riad|Singapore|Dalla cima si può vedere il tramonto due volte: prima alla base, poi in alto.|torri,primati,deserto,Sole
+E|2|Big Ben è il nome di una torre, di un orologio, di un ponte o di una campana?|Una campana|Una torre|Un orologio|Un ponte|La torre si chiama Elizabeth Tower.|torri,Inghilterra,misurare il tempo,suono,errori
+E|1|In quale città si trovano le torri degli Asinelli e Garisenda?|Bologna|Pavia|Siena|Lucca|Nel Medioevo in città ce n'erano decine.|torri,Medioevo,poesia
+E|2|Quale museo si trova nella Mole Antonelliana?|Del cinema|Dell'automobile|Egizio|Della montagna|L'edificio era nato come sinagoga.|torri,architettura,>cinema
+E|2|Quale città italiana ha il museo egizio più antico del mondo?|Torino|Firenze|Napoli|Bologna|Fu fondato nel 1824.|Egitto,primati,misteri
+E|2|Dove portava il Ponte dei Sospiri di Venezia?|Alle prigioni|A una chiesa|Al teatro|Al mercato|I sospiri erano quelli dei condannati, non degli innamorati.|Venezia,ponti,errori,amore
+E|1|In quale città si trova il Golden Gate?|San Francisco|New York|Los Angeles|Seattle|Non è dorato: il suo colore si chiama «arancione internazionale».|ponti,Stati Uniti,oro,colori
+E|2|Quale Paese ha un cedro sulla bandiera?|Libano|Cipro|Siria|Grecia|Con quel legno i Fenici costruivano le loro navi.|bandiere,alberi,navi
+E|1|Quale Paese ha per bandiera un cerchio rosso su fondo bianco?|Giappone|Corea del Sud|Svizzera|Vietnam|Rappresenta il Sole.|bandiere,Sole,isole,>Giappone
+E|2|Quante strisce ha la bandiera degli Stati Uniti?|13|50|12|15|Ricordano le colonie che si ribellarono all'Inghilterra.|bandiere,Stati Uniti,numeri,rivoluzioni
+E|2|Oltre al Vaticano, quale Stato ha la bandiera quadrata?|Svizzera|Monaco|Danimarca|Belgio|Con i colori invertiti è diventata il simbolo della Croce Rossa.|bandiere,montagne,medicina
+E|2|Quale nazione del Regno Unito ha un drago rosso sulla bandiera?|Galles|Scozia|Inghilterra|Irlanda del Nord|Nella leggenda combatte contro un drago bianco, simbolo dei Sassoni.|bandiere,mostri,miti
+E|3|In quale Paese nasce il Nilo Azzurro?|Etiopia|Egitto|Uganda|Kenya|A Khartoum, in Sudan, si unisce al Nilo Bianco.|fiumi,Africa,Egitto,>caffè
+E|3|Quale Paese dichiara il maggior numero di isole al mondo?|Svezia|Indonesia|Filippine|Grecia|Più di 260.000, quasi tutte disabitate.|isole,primati,mare
+E|3|Quale Paese ha più piramidi dell'Egitto?|Sudan|Libia|Iraq|Tunisia|Sono più piccole e ripide: le costruirono i re della Nubia.|Egitto,errori,Africa,misteri
+E|1|Quale Paese è attraversato dal canale tra Atlantico e Pacifico?|Panama|Nicaragua|Costa Rica|Colombia|Le navi salgono di 26 metri con le chiuse e poi ridiscendono.|navi,America Latina,acqua,mare
+E|1|Quale città è famosa per i suoi Sassi?|Matera|Alberobello|Lecce|Potenza|Pasolini ci girò Il Vangelo secondo Matteo.|architettura,cinema,misteri
+E|2|Quale isola greca è ciò che resta di un enorme vulcano esploso?|Santorini|Mykonos|Rodi|Corfù|C'è chi collega quell'eruzione al mito di Atlantide.|vulcani,isole,miti,antichi Greci
+E|2|Quale vulcano è detto «il faro del Mediterraneo»?|Stromboli|Vesuvio|Etna|Vulcano|Erutta quasi di continuo da più di mille anni.|vulcani,Sicilia,luce,navi
+E|2|Quale isola europea ricava quasi tutta l'elettricità dall'acqua e dal calore della Terra?|Islanda|Irlanda|Malta|Cipro|Con l'acqua calda del sottosuolo si scaldano anche le case.|elettricità,vulcani,acqua,ghiaccio
+E|2|In quale Paese si trova il Salar de Uyuni, la più grande distesa di sale del mondo?|Bolivia|Perù|Argentina|Messico|Quando piove diventa uno specchio. Sotto la crosta c'è molto litio.|sale,deserto,America Latina,metalli
+E|2|Quale grande lago si trova a 3.800 metri, tra Perù e Bolivia?|Titicaca|Maracaibo|Bajkal|Ontario|Gli Uros vivono su isole galleggianti fatte di canne.|acqua,montagne,America Latina,isole
+E|2|Qual è la capitale più a ovest dell'Europa continentale?|Lisbona|Madrid|Parigi|Bruxelles|Il terremoto del 1755 la distrusse quasi del tutto.|esplorazioni,mare,viaggi
+E|2|In quale città arrivava l'Orient Express partito da Parigi?|Istanbul|Mosca|Il Cairo|Gerusalemme|Il primo viaggio è del 1883.|treni,viaggi,misteri,Parigi
+E|1|Sotto quale mare passano i treni tra Londra e Parigi?|La Manica|Il Mare del Nord|Il Baltico|Il Mare d'Irlanda|Il tratto sotto il mare misura circa 38 chilometri.|treni,mare,Francia,>Inghilterra
+E|3|Qual è la capitale della Mongolia?|Ulan Bator|Astana|Tashkent|Katmandu|È considerata la capitale più fredda del mondo.|ghiaccio,primati,cavalli
+E|1|Qual è la montagna più alta delle Alpi?|Monte Bianco|Monte Rosa|Cervino|Gran Paradiso|La prima salita, nel 1786, riuscì a un cercatore di cristalli e a un medico.|montagne,primati,Francia,ghiaccio
+E|2|Quale Paese produce più cacao al mondo?|Costa d'Avorio|Brasile|Ecuador|Messico|Insieme al vicino Ghana ne produce circa metà.|cioccolato,Africa,primati,alberi
+E|2|Come si chiamava un tempo lo Sri Lanka?|Ceylon|Siam|Birmania|Formosa|Il vecchio nome è rimasto al tè.|isole,parole,India,spezie
+E|1|Vicino a quale Paese si trova la Grande Barriera Corallina?|Australia|Messico|Filippine|Madagascar|È lunga circa 2.300 chilometri.|mare,primati,colori,>Australia
+E|1|Quale statua dorata sta in cima al Duomo di Milano?|La Madonnina|Sant'Ambrogio|San Michele|L'Angelo custode|È rivestita di foglie d'oro e si trova a oltre 100 metri da terra.|Milano,oro,architettura,scultura
+
+N|2|Qual è il pianeta più caldo del sistema solare?|Venere|Mercurio|Marte|Giove|La sua atmosfera trattiene il calore: in superficie si superano i 450 gradi.|pianeti,errori,fuoco,>dei
+N|2|Quale pianeta è così poco denso che, in teoria, galleggerebbe sull'acqua?|Saturno|Giove|Marte|Nettuno|I suoi anelli sono fatti soprattutto di ghiaccio.|pianeti,acqua,>ghiaccio
+N|2|Perché Marte è rosso?|Per la ruggine|Per il calore|Per la lava|Per le alghe|Per questo colore gli antichi gli diedero il nome del dio della guerra.|pianeti,colori,guerra,>metalli,>dei
+N|2|Quale sapore i gatti non riescono a sentire?|Il dolce|L'amaro|Il salato|L'acido|Vale per tutti i felini, tigri e leoni compresi.|felini,errori,zucchero
+N|2|Che cosa sono quasi sempre i gatti di tre colori?|Femmine|Maschi|Sordi|Senza coda|Il gene del colore arancione si trova sul cromosoma X.|felini,colori,codici
+N|1|Quante cavità ha il cuore umano?|Quattro|Due|Tre|Sei|Batte circa centomila volte al giorno.|cuore,corpo umano,numeri,medicina
+N|1|Quale animale ha un collo lunghissimo ma solo sette vertebre cervicali, come noi?|Giraffa|Struzzo|Fenicottero|Cigno|Per spingere il sangue fino alla testa ha una pressione circa doppia della nostra.|corpo umano,Africa,primati,cuore
+N|1|Quale pesce maschio porta le uova in una tasca sulla pancia?|Cavalluccio marino|Pesce pagliaccio|Pesce palla|Tonno|È lui a partorire i piccoli.|uova,mare,amore
+N|3|Che cosa decide se da un uovo di tartaruga marina nascerà un maschio o una femmina?|La temperatura|La Luna|La profondità del mare|L'età della madre|Con la sabbia più calda nascono femmine.|uova,mare,Sole
+N|1|Quale uccello depone le uova nei nidi degli altri?|Il cuculo|Il merlo|Il corvo|Il picchio|Il piccolo, appena nato, butta fuori dal nido le altre uova.|uccelli,uova,misurare il tempo
+N|3|Quale uccello migra ogni anno da un polo all'altro?|La sterna artica|La cicogna|La rondine|La gru|Nella vita percorre una distanza pari a più viaggi dalla Terra alla Luna.|uccelli,viaggi,ghiaccio,primati,>Luna
+N|1|Dove vivono gli orsi polari?|Nell'Artico|In Antartide|In Patagonia|Sull'Himalaya|Per questo in natura non incontrano mai un pinguino.|ghiaccio,errori,mare
+N|3|Di che colore è la pelle dell'orso polare, sotto la pelliccia?|Nera|Bianca|Rosa|Grigia|I peli sembrano bianchi ma sono trasparenti.|colori,ghiaccio,luce
+N|1|Quale uccello che non vola è il simbolo della Nuova Zelanda?|Kiwi|Emù|Pinguino|Struzzo|Il frutto fu chiamato così negli anni Cinquanta, per venderlo meglio.|uccelli,isole,parole,>uova
+N|2|Su quale isola viveva il dodo?|Mauritius|Cuba|Tasmania|Islanda|Si estinse nel Seicento, meno di un secolo dopo l'arrivo degli olandesi.|uccelli,isole,navi
+N|1|Qual è l'unico mammifero che vola davvero?|Pipistrello|Scoiattolo volante|Petauro dello zucchero|Lemure|Le altre specie «volanti» planano soltanto.|volo,mostri,suono
+N|2|Quante ali ha una mosca?|Due|Quattro|Sei|Otto|Le altre due si sono trasformate in piccoli bilancieri che la tengono in equilibrio.|insetti,volo,numeri
+N|1|Perché le lucciole adulte si accendono?|Per corteggiarsi|Per scaldarsi|Per vedere meglio|Per digerire|È una luce quasi fredda: disperde pochissimo calore.|insetti,luce,amore,codici
+N|2|Quali insetti costruiscono torri di terra alte anche diversi metri?|Le termiti|Le vespe|Le cicale|I grilli|I loro sistemi di aerazione hanno ispirato anche degli architetti.|insetti,torri,architettura,Africa
+N|3|Da quale insetto si ricava il rosso carminio?|Cocciniglia|Coccinella|Zanzara|Libellula|Si usa ancora in cosmetici e alimenti, con la sigla E120.|insetti,colori,America Latina,moda,codici
+N|2|Quale farfalla migra dal Canada fino al Messico?|Monarca|Macaone|Cavolaia|Vanessa|Chi torna a nord non è chi è partito: servono più generazioni.|insetti,viaggi,America Latina,>re e regine
+N|3|Quanto è caldo un fulmine rispetto alla superficie del Sole?|5 volte di più|La metà|Un decimo|1.000 volte di più|Arriva a circa 30.000 gradi. Il tuono è l'aria che si espande di colpo.|elettricità,Sole,fuoco,>suono
+N|2|Quale pesce dei fiumi sudamericani dà le scosse più forti?|L'anguilla elettrica|Il piranha|La murena|Il pesce gatto|Può superare gli 800 volt. Nonostante il nome, non è una vera anguilla.|fiumi,America Latina,primati,>elettricità
+N|2|In quale isola d'Europa non vivono serpenti selvatici?|Irlanda|Sicilia|Corsica|Creta|La leggenda ringrazia san Patrizio. In realtà, dopo l'era glaciale, non ci sono mai arrivati.|serpenti,isole,miti,ghiaccio
+N|1|Perché i serpenti tirano fuori di continuo la lingua?|Per annusare|Per bere|Per rinfrescarsi|Per sputare veleno|Raccoglie particelle nell'aria e le porta a un organo sul palato.|serpenti,errori,veleni
+N|1|Quale animale forniva il veleno per le cerbottane in Colombia?|Una rana|Un ragno|Un pipistrello|Un pesce|Allevata in cattività, con un'altra dieta, perde il veleno.|veleni,colori,America Latina
+N|2|Quale pesce velenoso, in Giappone, possono prepararlo solo cuochi autorizzati?|Pesce palla|Tonno|Anguilla|Pesce spada|Il piatto si chiama fugu.|veleni,Giappone,in cucina,mare
+N|3|Quale pianta da frutto, per la botanica, è un'erba gigante e non un albero?|Banano|Mango|Fico|Ciliegio|Quello che sembra un tronco è fatto di foglie arrotolate.|piante,errori,primati,>alberi
+N|3|Nella fragola, quali sono i veri frutti per la botanica?|I puntini gialli|La polpa rossa|Le foglioline|I fiori|Ognuno contiene un seme. La polpa è solo il loro sostegno.|piante,errori,in cucina
+N|2|Da quale tipo di fiore viene la vaniglia?|Orchidea|Gelsomino|Magnolia|Rosa|È originaria del Messico. Altrove i fiori si impollinano a mano, uno per uno.|spezie,piante,America Latina,in cucina
+N|2|Quale parte dell'albero è la cannella?|La corteccia|La radice|La foglia|Il seme|Seccandosi si arrotola da sola.|spezie,in cucina,piante,>alberi
+N|1|Che cosa sono, per la botanica, i chicchi di caffè?|Semi|Foglie|Radici|Cortecce|Stanno dentro un frutto rosso che sembra una ciliegia.|caffè,piante,>alberi
+N|2|Quale animale «produce» il kopi luwak, uno dei caffè più cari al mondo?|Lo zibetto|La scimmia|Il pappagallo|La tigre|Mangia le bacche e restituisce i chicchi, che poi vengono lavati e tostati.|caffè,isole,denaro
+N|3|Da quale Paese asiatico viene l'antenata delle nostre mele?|Kazakistan|Giappone|Thailandia|Iraq|Lì le foreste di meli selvatici esistono ancora.|mele,alberi,montagne
+N|1|Che cosa contiene la gobba del cammello?|Grasso|Acqua|Osso|Aria|Però quando trova l'acqua può berne più di cento litri in pochi minuti.|deserto,errori,acqua
+N|2|Come si chiama la piccola volpe del Sahara dalle orecchie enormi?|Fennec|Iena|Caracal|Dingo|Le servono per sentire le prede sotto la sabbia e per disperdere il calore.|deserto,Africa,suono,fiabe
+N|3|Su quante dita per zampa cammina un cavallo?|Una|Due|Quattro|Cinque|Lo zoccolo è, in pratica, un'unghia gigante.|cavalli,corsa,numeri
+N|1|Quale cane porta il nome di un passo alpino?|San Bernardo|Terranova|Husky|Alano|La botticella al collo, con ogni probabilità, è l'invenzione di un pittore.|cani,montagne,ghiaccio,>pittura
+N|3|Quale insetto arrivato dall'America distrusse i vigneti europei nell'Ottocento?|La fillossera|La cavalletta|Il maggiolino|La cimice|La soluzione fu innestare le viti europee su radici americane.|vino,insetti,Francia,piante
+N|1|Quanti denti ha un adulto, contando quelli del giudizio?|32|28|36|24|Lo smalto è il tessuto più duro del nostro corpo.|corpo umano,numeri,medicina
+N|2|Quale gruppo sanguigno è il donatore universale di globuli rossi?|0 negativo|AB positivo|A negativo|B positivo|I gruppi li scoprì Karl Landsteiner, che per questo vinse il Nobel.|medicina,cuore,corpo umano,premi Nobel
+N|1|Quale molecola ha la forma di una doppia elica?|Il DNA|L'acqua|L'insulina|Lo zucchero|Decisiva per scoprirlo fu una fotografia ottenuta nel laboratorio di Rosalind Franklin.|codici,premi Nobel,corpo umano,>donne
+N|1|Che cosa contribuì a far estinguere i grandi dinosauri, 66 milioni di anni fa?|Un asteroide|L'uomo|Una pestilenza|Un diluvio|Il cratere è in Messico ed è largo quasi 200 chilometri.|mostri,stelle,America Latina,fuoco
+N|2|Quali animali marini cantano melodie che cambiano di anno in anno?|Le megattere|I tonni|Le tartarughe|Gli squali|A cantare sono i maschi.|mare,suono,amore
+N|1|Come si chiama la nostra galassia?|Via Lattea|Andromeda|Orione|Cassiopea|Per i Greci era il latte schizzato dal seno della dea Era.|stelle,miti,parole
+N|3|Chi è comparso prima sulla Terra: squali, fiori, dinosauri o uomo?|Gli squali|I fiori|I dinosauri|L'uomo|Nuotano nei mari da più di 400 milioni di anni.|mare,misurare il tempo,mostri,primati
+
+I|1|Chi brevettò il telefono nel 1876?|Alexander Graham Bell|Thomas Edison|Samuel Morse|Nikola Tesla|Antonio Meucci ci era arrivato prima, ma non aveva i soldi per rinnovare la sua domanda.|suono,elettricità,invenzioni,Stati Uniti
+I|1|Chi inventò la dinamite?|Alfred Nobel|Robert Oppenheimer|Antoine Lavoisier|Samuel Colt|Con il patrimonio che aveva accumulato istituì i premi che portano il suo nome.|invenzioni,fuoco,guerra,denaro,>premi Nobel
+I|2|Quale fisico italiano costruì a Chicago la prima pila atomica?|Enrico Fermi|Ettore Majorana|Carlo Rubbia|Edoardo Amaldi|Era il 1942, sotto le tribune di un campo sportivo.|premi Nobel,prime volte,guerra,Stati Uniti,>Roma
+I|1|Quale scienziata italiana vinse il Nobel per la medicina nel 1986?|Rita Levi-Montalcini|Margherita Hack|Maria Montessori|Laura Bassi|Durante la guerra studiava embrioni di pollo in un laboratorio allestito in camera da letto.|donne,premi Nobel,medicina,uova
+I|2|Quale di questi Nobel non esiste: pace, chimica, matematica o letteratura?|Matematica|Pace|Chimica|Letteratura|Il suo equivalente è la medaglia Fields, riservata a chi ha meno di 40 anni.|premi Nobel,numeri,errori
+I|1|Come si chiama un gruppo di 8 bit?|Byte|Pixel|Hertz|Chip|Con 8 bit si possono scrivere 256 valori diversi.|computer,numeri,codici
+I|2|Quale computer batté il campione di scacchi Garry Kasparov nel 1997?|Deep Blue|AlphaGo|Watson|Siri|Valutava circa 200 milioni di posizioni al secondo.|computer,giochi,prime volte,>colori
+I|3|Quale azienda italiana lanciò nel 1965 la Programma 101, uno dei primi computer da tavolo?|Olivetti|Fiat|Pirelli|Ferrania|Alcuni esemplari li comprò anche la NASA, per il programma Apollo.|computer,invenzioni,prime volte,>Luna
+I|3|Per che cosa fu inventato il codice QR, in Giappone nel 1994?|I pezzi d'auto|I menu|I biglietti del treno|I medicinali|L'ingegnere prese spunto dalle pedine bianche e nere del gioco del go.|codici,computer,Giappone,giochi
+I|3|Di che materiale era il guscio del primo mouse?|Legno|Alluminio|Ceramica|Gomma|Lo inventò Douglas Engelbart negli anni Sessanta.|computer,invenzioni,>alberi
+I|1|Chi inventò la scrittura a puntini in rilievo per i ciechi?|Louis Braille|Samuel Morse|Helen Keller|Champollion|Aveva circa 15 anni e prese spunto da un sistema pensato per i soldati, da leggere al buio.|alfabeti,codici,Francia,libri
+I|3|Di quali parole è la sigla SOS?|Di nessuna|Save Our Souls|Save Our Ship|Send Out Sailors|Fu scelta perché in Morse è semplicissima: tre punti, tre linee, tre punti.|codici,navi,errori,parole
+I|2|In quale secolo comparvero in Italia i primi occhiali?|Nel Duecento|Nel Quattrocento|Nel Seicento|Nell'Ottocento|Servivano per leggere da vicino. Per la miopia si dovette aspettare ancora.|luce,invenzioni,Medioevo,Venezia
+I|1|Su quale isola Venezia trasferì le vetrerie nel 1291?|Murano|Burano|Torcello|Il Lido|Si temevano gli incendi. E così anche i segreti dei vetrai erano più al sicuro.|fuoco,Venezia,isole
+I|2|Quale strumento inventò Evangelista Torricelli?|Il barometro|Il telescopio|Il microscopio|La bussola|Usò un tubo pieno di mercurio.|invenzioni,metalli,Firenze
+I|1|Che cosa faceva muovere le prime locomotive?|Il vapore|Il gasolio|L'elettricità|Il vento|Nel 1829 la Rocket di Stephenson toccò quasi i 50 chilometri all'ora.|treni,acqua,Inghilterra,fuoco,velocità
+I|2|Quale ponte di New York fu completato nel 1883, anche grazie a Emily Roebling?|Brooklyn|Manhattan|Queensboro|Verrazzano|L'anno dopo ci fecero passare 21 elefanti, per dimostrare che era solido.|donne,architettura,Stati Uniti,ponti
+I|1|Quale forma usavano i Romani per costruire ponti e acquedotti?|L'arco|Il triangolo|La spirale|Il cubo|Il suo punto chiave è il cuneo in cima: senza quello, crolla tutto.|ponti,Roma antica,architettura,acqua
+I|2|Quale macchina resa sicura da Elisha Otis aprì la strada ai grattacieli?|L'ascensore|La gru|La betoniera|Il montacarichi a vapore|Per dimostrare il freno, ci salì sopra e fece tagliare la corda davanti al pubblico.|torri,invenzioni,Stati Uniti
+I|1|Quale caffettiera lanciò Alfonso Bialetti nel 1933?|La moka|La napoletana|L'espresso da bar|La cialda|È in alluminio e prende il nome da una città dello Yemen.|caffè,invenzioni,metalli,in cucina
+I|2|Da quale ortaggio si ricava gran parte dello zucchero prodotto in Europa?|Barbabietola|Carota|Patata|Zucca|A spingerne la coltivazione fu Napoleone, quando mancava lo zucchero di canna.|zucchero,piante,Francia,guerra
+I|2|Perché si sparge il sale sulle strade d'inverno?|Abbassa il punto di gelo|Scalda l'asfalto|Assorbe la neve|Uccide le alghe|È lo stesso motivo per cui il mare gela più tardi dei laghi.|sale,ghiaccio,acqua
+I|1|In quanti colori Newton divise l'arcobaleno?|Sette|Cinque|Sei|Dieci|Voleva che fossero tanti quante le note musicali.|luce,colori,numeri,Inghilterra,>suono
+I|1|Come si chiamano i raggi scoperti da Röntgen nel 1895?|Raggi X|Raggi gamma|Infrarossi|Ultravioletti|Una delle prime radiografie mostra la mano di sua moglie, con l'anello.|luce,medicina,premi Nobel,Germania,corpo umano
+I|2|Che cosa costruì John Harrison per calcolare la longitudine in mare?|Un orologio|Una bussola|Un cannocchiale|Un faro|Doveva restare preciso per mesi nonostante onde, umidità e sbalzi di temperatura.|navi,mare,Inghilterra,invenzioni,>misurare il tempo
+I|1|In quale Paese fu inventata la bussola?|Cina|Italia|Portogallo|Norvegia|All'inizio non serviva per navigare, ma per orientare bene case e tombe.|navi,invenzioni,viaggi,metalli,>Cina
+I|2|Che cosa scoprirono gli alchimisti cinesi cercando l'elisir dell'immortalità?|La polvere da sparo|Il tè|La porcellana|La seta|In cinese si chiama ancora «medicina di fuoco».|Cina,errori,guerra,fuoco
+I|2|Di chi porta il nome la successione 1, 1, 2, 3, 5, 8?|Fibonacci|Pitagora|Euclide|Gauss|Pisano, aiutò a diffondere in Europa le cifre che usiamo oggi.|numeri,Medioevo,piante
+I|1|Qual è l'unico numero primo pari?|Due|Quattro|Sei|Dieci|Su enormi numeri primi si basano molti sistemi che proteggono i nostri dati.|numeri,codici,computer
+I|1|Quanti zeri ha un miliardo?|Nove|Sei|Otto|Dodici|Un miliardo di secondi sono quasi 32 anni.|numeri,denaro,misurare il tempo
+I|1|Quale aereo di linea andava da Parigi a New York in circa tre ore e mezza?|Concorde|Jumbo|Airbus A380|Comet|Volava a circa il doppio della velocità del suono.|volo,velocità,Parigi,suono
+I|2|Chi superò per primo il muro del suono in volo, nel 1947?|Chuck Yeager|Neil Armstrong|Charles Lindbergh|Howard Hughes|Aveva due costole rotte e non lo aveva detto ai superiori.|velocità,muri,volo,suono
+I|2|Che cosa ispirò l'inventore del velcro?|Semi sul pelo del cane|Le zampe del geco|Una ragnatela|Le squame di un pesce|George de Mestral li guardò al microscopio e vide che erano pieni di uncini.|piante,invenzioni,montagne,>cani
+I|1|Quale prodotto da ufficio nacque da una colla troppo debole?|I Post-it|Lo scotch|La graffetta|La penna a sfera|L'idea venne a un corista stufo di perdere i segnalibri.|errori,invenzioni,libri,>colori
+I|1|Quanti uomini hanno camminato sulla Luna con le missioni Apollo?|12|2|6|24|L'ultimo a lasciarla fu Eugene Cernan, nel 1972.|Luna,numeri,esplorazioni
+I|2|Quale sonda è l'oggetto costruito dall'uomo più lontano dalla Terra?|Voyager 1|Cassini|New Horizons|Rosetta|Porta a bordo un disco dorato con suoni e musiche del nostro pianeta.|esplorazioni,stelle,pianeti,primati,>suono,>oro
+I|2|Quale metallo delle lattine nell'Ottocento era prezioso come l'oro?|Alluminio|Zinco|Ottone|Piombo|Si racconta che Napoleone III riservasse agli ospiti più importanti le posate fatte così.|metalli,oro,re e regine
+I|2|Di che cosa è fatta la mina di una matita?|Grafite e argilla|Piombo|Carbone e cera|Ardesia|È lo stesso elemento dei diamanti: il carbonio.|errori,pittura,libri
+I|2|Dalla corteccia di quale albero deriva la storia dell'aspirina?|Salice|Pino|Quercia|Castagno|La usavano contro il dolore già gli antichi.|medicina,alberi,antichi Greci
+I|1|Che cosa inventò Benjamin Franklin studiando i fulmini?|Il parafulmine|La lampadina|La pila|Il telegrafo|È anche uno dei firmatari della Dichiarazione d'indipendenza americana.|elettricità,invenzioni,Stati Uniti,rivoluzioni
+
+A|1|Quale opera di Puccini rimase incompiuta?|Turandot|Tosca|La bohème|Manon Lescaut|Alla prima Toscanini si fermò nel punto in cui Puccini aveva smesso di scrivere.|opera lirica,Cina,re e regine,Milano
+A|1|Chi compose Il barbiere di Siviglia?|Gioachino Rossini|Giuseppe Verdi|Gaetano Donizetti|Georges Bizet|Smise di scrivere opere a 37 anni e si dedicò anche alla cucina.|opera lirica,Spagna,>in cucina
+A|2|In quale città è ambientata La bohème?|Parigi|Vienna|Milano|Madrid|Comincia in una soffitta gelata, la vigilia di Natale.|opera lirica,amore,ghiaccio,>Parigi
+A|2|In quale opera di Mozart c'è l'uccellatore Papageno?|Il flauto magico|Don Giovanni|Così fan tutte|Le nozze di Figaro|È in tedesco e mescola canto e dialoghi parlati.|opera lirica,uccelli,fiabe,strumenti musicali
+A|2|Quale opera di Verdi è tratta da La signora delle camelie?|La traviata|Rigoletto|Il trovatore|Nabucco|Alla prima, a Venezia nel 1853, fu un insuccesso.|opera lirica,amore,piante,Venezia
+A|1|Chi scrisse la poesia L'infinito?|Giacomo Leopardi|Ugo Foscolo|Giovanni Pascoli|Giosuè Carducci|Aveva 21 anni. Il colle si trova a Recanati, vicino a casa sua.|poesia,montagne,>mare
+A|2|Quale poeta scrisse versi brevissimi nelle trincee della Prima guerra mondiale?|Giuseppe Ungaretti|Eugenio Montale|Guido Gozzano|Umberto Saba|Era nato ad Alessandria d'Egitto da genitori lucchesi.|poesia,guerra,>Egitto
+A|3|Quale poeta siciliano vinse il Nobel nel 1959?|Salvatore Quasimodo|Eugenio Montale|Giuseppe Ungaretti|Ignazio Buttitta|Tradusse i lirici greci in un italiano modernissimo.|poesia,premi Nobel,>Sicilia,>antichi Greci
+A|2|Quale italiana vinse il Nobel per la letteratura nel 1926?|Grazia Deledda|Elsa Morante|Matilde Serao|Sibilla Aleramo|Era nata a Nuoro e aveva frequentato la scuola solo fino alle elementari.|donne,premi Nobel,isole,libri
+A|1|Come si chiama la poesia giapponese di tre versi?|Haiku|Kabuki|Origami|Manga|Le sillabe sono 5, 7 e 5.|poesia,Giappone,numeri
+A|2|Quale poeta latino scrisse L'arte di amare e finì in esilio?|Ovidio|Orazio|Virgilio|Lucrezio|Augusto lo mandò sul Mar Nero. Il vero motivo non lo sappiamo.|poesia,amore,Roma antica,misteri
+A|1|Come si chiama la donna amata da Petrarca?|Laura|Beatrice|Fiammetta|Silvia|Nel Canzoniere gioca spesso con le parole: l'aura, il lauro, l'oro.|poesia,amore,Medioevo,donne
+A|1|Quale artista è famoso per i tagli sulla tela?|Lucio Fontana|Alberto Burri|Giorgio de Chirico|Giorgio Morandi|Era nato in Argentina e lavorò soprattutto a Milano.|pittura,Milano,misteri,>America Latina
+A|1|Chi dipinse L'urlo?|Edvard Munch|Gustav Klimt|Egon Schiele|James Ensor|Nel 1994 i ladri lasciarono un biglietto: grazie per la scarsa sorveglianza.|pittura,suono,misteri,colori
+A|1|Chi dipinse Il bacio, il quadro coperto di foglia d'oro?|Gustav Klimt|Francesco Hayez|Marc Chagall|Edvard Munch|Suo padre faceva l'orafo.|pittura,amore,oro
+A|1|Quale pittore dipinse centinaia di volte le ninfee del suo giardino?|Claude Monet|Edgar Degas|Paul Gauguin|Henri Matisse|Negli ultimi anni aveva la cataratta, e i suoi colori cambiarono.|pittura,acqua,piante,ponti,Francia
+A|1|Quale pittore fuggì da Roma dopo aver ucciso un uomo?|Caravaggio|Raffaello|Tiziano|Guido Reni|Finì a Napoli, a Malta e in Sicilia, continuando a dipingere capolavori.|pittura,Roma,luce,misteri,>Sicilia,>Napoli
+A|2|Quale pittrice del Seicento dipinse più volte Giuditta che decapita Oloferne?|Artemisia Gentileschi|Sofonisba Anguissola|Rosalba Carriera|Lavinia Fontana|Fu la prima donna ammessa all'Accademia del disegno di Firenze.|donne,pittura,Firenze,guerra
+A|2|Chi è l'autore della Grande onda?|Hokusai|Hiroshige|Utamaro|Miyazaki|È una stampa. Quella piccola montagna sullo sfondo è il Fuji.|mare,Giappone,montagne,pittura
+A|1|Chi affrescò la Cappella degli Scrovegni?|Giotto|Cimabue|Masaccio|Mantegna|La cometa sopra la Natività potrebbe essere quella di Halley, vista nel 1301.|pittura,Medioevo,stelle
+A|1|Chi dipinse gli orologi molli?|Salvador Dalí|René Magritte|Joan Miró|Max Ernst|Raccontò che l'idea gli venne guardando un camembert che si scioglieva.|pittura,misurare il tempo,Spagna,insetti
+A|2|Quale frutto copre il volto dell'uomo con la bombetta di Magritte?|Una mela|Una pera|Un'arancia|Un limone|Il quadro si chiama Il figlio dell'uomo.|pittura,misteri,moda,>mele
+A|2|Chi scolpì Paolina Borghese distesa come Venere?|Antonio Canova|Gian Lorenzo Bernini|Donatello|Michelangelo|Paolina era la sorella di Napoleone.|scultura,Roma,donne,dei
+A|1|Chi scolpì Il pensatore?|Auguste Rodin|Antonio Canova|Alberto Giacometti|Medardo Rosso|In origine doveva essere Dante, seduto sopra la Porta dell'Inferno.|scultura,Parigi,poesia
+A|1|Che cosa manca alla Venere di Milo?|Le braccia|La testa|Il naso|I piedi|Fu ritrovata nel 1820 da un contadino su un'isola greca.|scultura,antichi Greci,isole,dei,Parigi
+A|1|In quale fontana si tuffa Anita Ekberg ne La dolce vita?|Fontana di Trevi|Fontana dei Fiumi|Fontana del Tritone|La Barcaccia|Le monete gettate dai turisti vanno in beneficenza.|Roma,acqua,cinema,denaro,scultura
+A|1|In quale film Charlie Chaplin finisce tra gli ingranaggi di una fabbrica?|Tempi moderni|Il monello|La febbre dell'oro|Il circo|È l'ultima apparizione del personaggio di Charlot con il bastoncino.|cinema,invenzioni,velocità,metalli
+A|1|Quale fiaba diventò nel 1937 il primo lungometraggio animato della Disney?|Biancaneve|Cenerentola|Pinocchio|La sirenetta|Disney ricevette un Oscar speciale: una statuetta grande e sette piccole.|fiabe,cinema,prime volte,>mele
+A|1|Chi diresse La città incantata?|Hayao Miyazaki|Akira Kurosawa|Takeshi Kitano|Katsuhiro Otomo|Nel 2003 vinse l'Oscar come miglior film d'animazione.|cinema,Giappone,mostri,acqua,volo
+A|1|In quale città è ambientato Ladri di biciclette?|Roma|Milano|Napoli|Torino|Il protagonista era un vero operaio, non un attore.|cinema,guerra,velocità,>Roma
+A|1|Chi diresse Lo squalo?|Steven Spielberg|George Lucas|Alfred Hitchcock|Ridley Scott|Lo squalo meccanico si rompeva sempre: per questo nel film si vede così poco.|cinema,mare,mostri,errori
+A|1|Con che cosa si punge la Bella addormentata?|Un fuso|Una spina|Un coltello|Uno spillone d'oro|È l'attrezzo che serve per filare: un altro filo che porta guai.|fiabe,re e regine,moda
+A|1|Quanti sono i ladroni di Alì Babà?|40|7|12|100|La storia fu aggiunta alle Mille e una notte da un traduttore francese.|fiabe,numeri,oro,Francia
+A|1|Chi racconta le storie delle Mille e una notte?|Sheherazade|Aladino|Sindbad|Salomè|Interrompe ogni racconto sul più bello, così il re la lascia viva fino al giorno dopo.|fiabe,donne,re e regine,amore
+A|2|Che cosa usa Pollicino, la prima volta, per ritrovare la strada di casa?|Sassolini|Briciole|Un filo|Monete|Le briciole le usa la seconda volta, e se le mangiano gli uccelli.|fiabe,alberi,viaggi
+A|1|Chi scrisse Favole al telefono?|Gianni Rodari|Italo Calvino|Dino Buzzati|Carlo Collodi|A raccontarle è un commesso viaggiatore che ogni sera chiama la figlia.|fiabe,libri,viaggi
+A|1|Chi è il re degli dei greci?|Zeus|Apollo|Ares|Poseidone|Da bambino fu nascosto al padre Crono in una grotta di Creta.|dei,antichi Greci,miti,>elettricità
+A|1|Quale dio nordico combatte con un martello?|Thor|Odino|Loki|Balder|È lui che si nasconde nel giovedì inglese, «Thursday».|dei,miti,metalli,>misurare il tempo
+A|1|Quale dio egizio ha la testa di sciacallo?|Anubi|Horus|Ra|Thot|Proteggeva le tombe e presiedeva all'imbalsamazione.|dei,Egitto,cani,miti
+A|1|Chi è il dio greco del vino?|Dioniso|Ermes|Apollo|Efesto|Dalle sue feste, ad Atene, nacque il teatro.|vino,dei,antichi Greci,>teatro
+A|1|Quale dio indiano ha la testa di elefante?|Ganesha|Shiva|Vishnu|Krishna|È il protettore degli inizi e della scrittura.|dei,India,miti,>libri
+A|1|Quale re trasformava in oro tutto ciò che toccava?|Mida|Creso|Minosse|Priamo|Si liberò del dono lavandosi in un fiume, le cui sabbie da allora erano dorate.|miti,re e regine,fiumi,oro
+A|1|Chi traghetta le anime dei morti nell'aldilà?|Caronte|Cerbero|Minosse|Plutone|I Greci mettevano una moneta in bocca ai defunti per pagarlo.|fiumi,miti,poesia,>denaro
+A|1|In quale città lavorava Antonio Stradivari?|Cremona|Venezia|Parma|Bologna|Dei suoi strumenti ne restano circa 650.|strumenti musicali,alberi,suono,denaro
+A|1|Quante corde ha un violino?|Quattro|Cinque|Sei|Otto|Nell'archetto ci sono crini di cavallo.|strumenti musicali,numeri,suono,>cavalli
+A|2|Quanti tasti ha un pianoforte moderno?|88|64|76|100|52 sono bianchi e 36 neri.|strumenti musicali,numeri,suono,colori
+A|2|Chi compose il Bolero?|Maurice Ravel|Claude Debussy|Georges Bizet|Erik Satie|Il tamburo ripete lo stesso ritmo dall'inizio alla fine, per circa un quarto d'ora.|suono,Francia,strumenti musicali,>Spagna
+A|1|Con quale nome d'arte è famoso Farrokh Bulsara, nato a Zanzibar?|Freddie Mercury|David Bowie|Elton John|Cat Stevens|Disegnò lui lo stemma dei Queen, usando i segni zodiacali del gruppo.|suono,isole,Africa,Inghilterra,>pianeti
+A|3|Chi vinse il primo Festival di Sanremo, nel 1951?|Nilla Pizzi|Mina|Rita Pavone|Ornella Vanoni|I cantanti in gara erano solo tre, e la canzone si intitolava Grazie dei fiori.|suono,piante,donne,prime volte
+A|1|Chi scrisse Ventimila leghe sotto i mari?|Jules Verne|Emilio Salgari|Herman Melville|Robert L. Stevenson|Le leghe misurano la distanza percorsa, non la profondità.|mare,libri,navi,mostri,Francia
+A|1|Come si chiama la balena bianca inseguita dal capitano Achab?|Moby Dick|Nautilus|Leviatano|Pequod|Il romanzo si ispira anche a una vera baleniera affondata da un capodoglio.|mare,libri,navi,colori
+A|1|Chi scrisse Se questo è un uomo?|Primo Levi|Italo Calvino|Giorgio Bassani|Cesare Pavese|Era un chimico: un altro suo libro ha un elemento per ogni capitolo.|libri,guerra,>metalli
+A|1|Dove va a vivere il barone rampante di Calvino?|Sugli alberi|In una torre|Su una nave|In una grotta|Ci sale a 12 anni, dopo aver rifiutato un piatto di lumache.|libri,fiabe,rivoluzioni,>alberi
+A|1|Contro che cosa si lancia Don Chisciotte, credendoli giganti?|I mulini a vento|I cammelli|Le navi|Le torri di un castello|Il suo cavallo, magrissimo, si chiama Ronzinante.|Spagna,libri,errori,mostri,cavalli
+A|1|Chi scrisse Sei personaggi in cerca d'autore?|Luigi Pirandello|Eduardo De Filippo|Dario Fo|Carlo Goldoni|Alla prima, a Roma nel 1921, il pubblico gridò «Manicomio!».|teatro,premi Nobel,libri,>Sicilia
+A|1|Chi scrisse Natale in casa Cupiello?|Eduardo De Filippo|Totò|Luigi Pirandello|Dario Fo|Sul palco recitava con i fratelli Titina e Peppino.|teatro,Napoli,misurare il tempo
+A|2|Chi scrisse La locandiera?|Carlo Goldoni|Vittorio Alfieri|Pietro Metastasio|Dario Fo|In un solo anno, per scommessa con il pubblico, scrisse sedici commedie.|teatro,Venezia,donne,amore
+A|1|Chi scrisse Assassinio sull'Orient Express?|Agatha Christie|Arthur Conan Doyle|Georges Simenon|Patricia Highsmith|Aveva lavorato in farmacia: per questo i suoi delitti sono così precisi sui veleni.|treni,misteri,libri,donne,veleni,Inghilterra
+
+V|2|Quale nazionale di calcio vinse i Mondiali nel 1958, 1962 e 1970?|Brasile|Argentina|Uruguay|Inghilterra|Pelé c'era tutte e tre le volte.|calcio,America Latina,numeri
+V|1|In quale squadra italiana giocò Maradona?|Napoli|Juventus|Milan|Roma|Con lui la squadra vinse i suoi primi due scudetti.|calcio,America Latina,re e regine,>Napoli
+V|3|Da quale squadra inglese la Juventus prese la maglia bianconera?|Notts County|Newcastle|Fulham|Liverpool|Prima giocava in rosa.|calcio,moda,colori,Inghilterra
+V|2|In quale Paese si giocarono i primi Mondiali di calcio, nel 1930?|Uruguay|Brasile|Italia|Francia|Diverse squadre europee fecero il viaggio sulla stessa nave.|calcio,prime volte,navi,>America Latina
+V|1|Quante lettere ha l'alfabeto italiano, senza quelle straniere?|21|24|26|23|J, K, W, X e Y arrivano da altre lingue.|alfabeti,numeri,parole
+V|1|Quale alfabeto si usa in Russia?|Cirillico|Greco|Latino|Runico|Prende il nome da san Cirillo, che in realtà ne inventò un altro.|alfabeti,Russia,parole
+V|3|Quanti sistemi di scrittura mescola il giapponese?|Tre|Uno|Due|Sei|Sono hiragana, katakana e kanji, e convivono nella stessa frase.|alfabeti,Giappone,numeri
+V|2|Quale gioco cinese si gioca in quattro con 144 tessere?|Mahjong|Go|Domino|Shanghai|All'inizio della partita le tessere si dispongono a formare un muro.|giochi,Cina,numeri,>muri
+V|3|Quale gioco da tavolo deriva da uno nato per criticare i grandi proprietari?|Monopoly|Risiko|Cluedo|Scarabeo|Lo brevettò nel 1904 una donna, Elizabeth Magie.|giochi,denaro,donne,Stati Uniti
+V|3|Quale gioco da tavolo inventò il regista francese Albert Lamorisse?|Risiko|Monopoly|Cluedo|Forza quattro|Vinse anche un Oscar, per Il palloncino rosso.|giochi,guerra,cinema,Francia
+V|1|In quale Paese nacque Tetris?|Unione Sovietica|Giappone|Stati Uniti|Corea del Sud|Lo programmò Aleksej Pažitnov a Mosca nel 1984.|giochi,computer,>Russia
+V|2|In quale Paese fu inventato il cubo di Rubik?|Ungheria|Polonia|Germania|Austria|Ernő Rubik impiegò circa un mese a risolverlo.|giochi,colori,invenzioni
+V|3|Da quale Paese arrivò in Francia l'antenato del croissant?|Austria|Italia|Spagna|Belgio|A Vienna si chiama Kipferl. In francese «croissant» vuol dire «crescente», come la Luna.|in cucina,errori,Francia,>Luna
+V|1|Quale formaggio si usa nel tiramisù?|Mascarpone|Ricotta|Robiola|Stracchino|È un dolce giovane: si è diffuso solo dagli anni Settanta.|caffè,in cucina,uova,zucchero
+V|2|Da che cosa prende il nome il cappuccino?|Dal saio dei frati|Dalla schiuma|Da un barista|Dalla tazza|Il colore è lo stesso.|caffè,parole,colori
+V|2|In quale città aprì nel 1720 il Caffè Florian, ancora in attività?|Venezia|Trieste|Torino|Roma|Tra i clienti ci furono Casanova e Goldoni.|caffè,teatro,primati,>Venezia
+V|3|Che mestiere faceva uno degli inventori della macchina per lo zucchero filato?|Dentista|Idraulico|Barbiere|Orologiaio|Si chiamava William Morrison. Il successo arrivò alla fiera di St. Louis del 1904.|zucchero,errori,invenzioni,medicina
+V|1|Di quale città è tipico il panettone?|Milano|Verona|Torino|Genova|La cupola alta arrivò solo nel Novecento, con Angelo Motta.|in cucina,zucchero,torri,>Milano
+V|1|Di quale città è tipico il pandoro?|Verona|Milano|Siena|Trento|Fu brevettato nel 1894 da Domenico Melegatti.|in cucina,oro,zucchero,stelle,>amore
+V|2|Quale dolce napoletano ha origini polacche?|Il babà|La sfogliatella|La pastiera|Gli struffoli|Arrivò a Napoli passando per la Francia di re Stanislao.|in cucina,Napoli,re e regine,zucchero
+V|1|Con quale legume si fa l'hummus?|Ceci|Lenticchie|Fave|Piselli|La salsa di sesamo che ci va dentro si chiama tahina.|in cucina,piante,deserto
+V|1|Con quale pasta si serve il ragù a Bologna?|Tagliatelle|Spaghetti|Penne|Orecchiette|Gli «spaghetti alla bolognese» sono famosi ovunque, tranne che lì.|in cucina,uova,errori
+V|1|Quali semi vuole il pesto alla genovese?|Pinoli|Mandorle|Sesamo|Zucca|Tradizionalmente si pesta tutto in un mortaio di marmo.|in cucina,alberi,piante
+V|3|Quale vino deve la sua fortuna al mercante inglese John Woodhouse?|Marsala|Chianti|Lambrusco|Vermentino|Lo fece rinforzare con alcol perché resistesse al viaggio in nave.|vino,Sicilia,Inghilterra,navi
+V|3|In quale Paese si sono trovate tracce di vino di circa 8.000 anni fa?|Georgia|Francia|Egitto|Spagna|Lì si fa ancora in grandi anfore interrate.|vino,misteri,primati,montagne
+V|2|Quale vino greco sa di resina di pino?|Retsina|Ouzo|Porto|Tokaj|Una volta la resina serviva a sigillare le anfore.|vino,alberi,antichi Greci
+V|1|Qual è la moneta del Regno Unito?|Sterlina|Dollaro|Corona|Franco|È la più antica moneta al mondo ancora in uso.|denaro,Inghilterra,metalli,primati
+V|3|Da quali animali viene la parola «pecunia», cioè denaro?|Dalle pecore|Dai cavalli|Dalle api|Dai cani|In latino «pecus» è il bestiame: per secoli la ricchezza si contò così.|denaro,parole,Roma antica
+V|3|Quanti numeri ha la roulette francese, zero compreso?|37|36|32|50|Se li sommi tutti ottieni 666.|giochi,denaro,numeri,Francia,>mostri
+V|1|Quale stilista lanciò il profumo N°5?|Coco Chanel|Christian Dior|Elsa Schiaparelli|Hubert de Givenchy|Era il quinto campione tra quelli che le avevano fatto provare.|moda,numeri,Parigi,donne
+V|3|A che cosa servivano i tacchi alti, nella Persia del X secolo?|Ad andare a cavallo|A ballare|A evitare il fango|A remare|Tenevano il piede fermo nella staffa. In Europa li portarono prima gli uomini.|moda,guerra,errori,>cavalli
+V|2|Quale colore rese di moda la regina Vittoria per l'abito da sposa?|Bianco|Rosso|Azzurro|Argento|Prima ci si sposava semplicemente con il vestito più bello che si aveva.|moda,amore,re e regine,colori
+V|2|Da quale popolo prende il nome la cravatta?|I Croati|I Cosacchi|Gli Scozzesi|I Cretesi|Dei mercenari la portavano al collo nella Francia del Seicento.|moda,parole,guerra,Francia
+V|1|Su quale superficie si gioca il Roland Garros?|Terra rossa|Erba|Cemento|Parquet|Il colore viene dai mattoni tritati. Garros era un aviatore, non un tennista.|giochi,Parigi,>volo,>colori
+V|1|Chi corse i 100 metri in 9,58 secondi, nel 2009?|Usain Bolt|Carl Lewis|Asafa Powell|Maurice Greene|Nel punto più veloce superò i 44 chilometri all'ora.|corsa,velocità,primati,isole
+V|1|In quale città Marcell Jacobs vinse l'oro olimpico dei 100 metri?|Tokyo|Parigi|Londra|Rio de Janeiro|Pochi minuti prima Gianmarco Tamberi aveva vinto quello del salto in alto.|corsa,Olimpiadi,velocità,>Giappone
+V|2|Chi vinse scalzo la maratona olimpica di Roma, nel 1960?|Abebe Bikila|Haile Gebrselassie|Emil Zátopek|Dorando Pietri|Quattro anni dopo, a Tokyo, vinse ancora, questa volta con le scarpe.|corsa,Olimpiadi,Roma,Africa
+V|1|In quale città Jesse Owens vinse quattro ori olimpici nel 1936?|Berlino|Los Angeles|Londra|Amsterdam|Uno era nel salto in lungo.|corsa,Olimpiadi,velocità,>Germania
+V|2|Che cosa si usò come canestro nella prima partita di basket, nel 1891?|Cesti per le pesche|Secchi di latta|Botti|Reti da pesca|Avevano il fondo: a ogni punto qualcuno doveva salire a riprendere la palla.|giochi,invenzioni,Stati Uniti,prime volte,>piante
+V|1|Quante buche ha un campo da golf regolamentare?|18|9|12|21|Nel 1971 l'astronauta Alan Shepard colpì due palline anche sulla Luna.|giochi,numeri,>Luna
+V|1|Chi era il grande rivale di Gino Bartali?|Fausto Coppi|Felice Gimondi|Marco Pantani|Costante Girardengo|Durante la guerra Bartali nascose documenti falsi nella bici per salvare degli ebrei.|velocità,montagne,guerra,>codici
+V|1|Quale sciatore vinse due ori alle Olimpiadi di Calgary, nel 1988?|Alberto Tomba|Gustav Thöni|Piero Gros|Kristian Ghedina|La Rai interruppe il Festival di Sanremo per trasmettere la sua gara.|Olimpiadi,montagne,ghiaccio,velocità
+V|1|Quale città ospitò con Cortina le Olimpiadi invernali del 2026?|Milano|Torino|Bolzano|Venezia|Cortina le aveva già ospitate nel 1956.|Olimpiadi,ghiaccio,montagne,>Milano
+V|2|Da quale parola viene «ciao»?|Schiavo|Pace|Amico|Salute|In veneziano «s-ciavo» voleva dire «servo vostro».|parole,Venezia,errori
+V|1|Da che cosa viene la parola «quarantena»?|Da quaranta giorni|Da un medico|Da un'isola|Da una nave|Era il periodo di isolamento per chi arrivava a Venezia durante le epidemie.|parole,medicina,navi,numeri,>Venezia
+V|1|Come si chiama una parola che si legge uguale anche al contrario?|Palindroma|Omonima|Onomatopea|Tronca|«Anna», «osso» e «ingegni» lo sono.|parole,codici,giochi
+V|1|Quale lingua ha più madrelingua al mondo?|Cinese mandarino|Inglese|Spagnolo|Arabo|Cambiando il tono della voce, la stessa sillaba vuol dire cose diverse.|parole,primati,>Cina
+V|2|Quale lingua inventò Zamenhof nel 1887 perché tutti si capissero?|Esperanto|Klingon|Elfico|Latino moderno|Il nome vuol dire «colui che spera».|parole,invenzioni,viaggi
+V|3|Quale ortaggio si intagliava in Irlanda, prima delle zucche di Halloween?|La rapa|La patata|La carota|Il cavolo|La zucca arrivò dopo, con gli emigrati in America.|mostri,luce,piante,isole
+V|2|Che cosa si mangia in Spagna ai dodici rintocchi di Capodanno?|Chicchi d'uva|Olive|Datteri|Lenticchie|Uno per rintocco: chi li finisce in tempo avrà fortuna.|Spagna,misurare il tempo,numeri,>vino
+V|1|Quanti animali ha l'oroscopo cinese?|12|7|9|10|L'unico che non esiste davvero è il drago.|Cina,numeri,stelle,misurare il tempo,>mostri
+V|2|Quale numero porta sfortuna in Italia, anche perché anagrammato in cifre romane dice «sono morto»?|17|13|9|21|XVII diventa VIXI, «ho vissuto», e quindi non vivo più.|numeri,Roma antica,codici,parole
+V|1|Quale cane aspettò per anni il padrone morto davanti a una stazione di Tokyo?|Hachiko|Balto|Argo|Rin Tin Tin|Accanto alla stazione di Shibuya c'è la sua statua.|cani,Giappone,treni,amore,scultura

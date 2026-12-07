@@ -1,0 +1,23 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'it.filorosso.gioco'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'it.filorosso.gioco'
+        minSdk 24
+        targetSdk 36
+        versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as int)
+        versionName "1.0.${System.getenv('GITHUB_RUN_NUMBER') ?: '0'}"
+    }
+    // il gioco sta in gioco/www ed è incluso così com'è
+    sourceSets { main { assets.srcDirs = ['../gioco'] } }
+    signingConfigs {
+        // chiave di prova, non segreta: serve solo a installare gli aggiornamenti sopra la versione precedente
+        prova { storeFile file('prova.keystore'); storePassword 'android'; keyAlias 'prova'; keyPassword 'android' }
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.prova'; signingConfig signingConfigs.prova; debuggable false }
+        release { minifyEnabled false }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

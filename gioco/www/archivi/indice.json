@@ -1,0 +1,7 @@
+[
+{"id":"base","nome":"Filo Rosso","nota":"Scritte a mano, con una curiosità ciascuna","n":507,"file":"archivi/base.json"},
+{"id":"mondo","nome":"Mondo e Italia","nota":"Capitali, bandiere, città, isole, piatti tipici","n":1019,"file":"archivi/mondo.json"},
+{"id":"sapere","nome":"Scienza, storia e sport","nota":"Elementi, date, animali, parole, campioni","n":886,"file":"archivi/sapere.json"},
+{"id":"arte","nome":"Arte, libri e musica","nota":"Romanzi, quadri, film, canzoni, miti","n":654,"file":"archivi/arte.json"},
+{"id":"concorsi","nome":"Cultura italiana","nota":"Selezione da ITALIC, Crisp-Unimib, licenza MIT","n":112,"file":"archivi/concorsi.json"}
+]
